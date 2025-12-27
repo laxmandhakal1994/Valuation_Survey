@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Professional Property Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-wrapper">
+    <form id="propertyForm">
+        
+        <div class="form-section active" id="section-1">
+            <div class="section-header">Step 1: Valuation Survey</div>
+            <div id="survey-container">
+                <div class="entry">
+                    <div class="entry-header"><h4 class="item-number">Survey 1</h4></div>
+                                      
+                    <div class="field-group">
+                        <label for="Date">Date of Site Inspection</label>
+                        <input type="date" id="date" name="date" required />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="BankName">Bank Name</label>
+                        <input type="text" id="BankName" name="BankName" required />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="BranchName">Branch Name</label>
+                        <input type="text" id="BranchName" name="BranchName" />
+                    </div>
+
+                    
+                </div>
+            </div>
+          
+            <div class="nav-btns">
+                <button type="button" class="next-btn">Next Step</button>
+            </div>
+        </div>
+
+        <div class="form-section" id="section-2">
+            <div class="section-header">Step 2: Client Details</div>
+            <div id="client-container">
+                <div class="entry">
+                    <div class="entry-header"><h4 class="item-number">Client 1</h4></div>
+                  
+                    <!-- CLIENT NAME -->
+                    <div class="field-group">
+                        <label for="ClientName">Client Name</label>
+                        <input type="text" id="ClientName" name="ClientName[]" required />
+                    </div>
+
+                    <!-- CLIENT ADDRESS -->
+                    <div class="field-group">
+                        <label for="ClientAddress">Client Address</label>
+                        <input type="text" id="ClientAddress" name="ClientAddress[]" required />
+                    </div>
+
+                    <!-- CLIENT CONTACT -->
+                    <div class="field-group">
+                        <label for="phone">Contact</label>
+                        <input type="number" id="phone" name="phone-number[]" />
+                    </div>
+
+                    <!-- CLIENT CITIZENSHIP NO. -->
+                    <div class="field-group">
+                        <label for="Citizenship No.">Client Citizenship No.</label>
+                        <input type="text" id="ClientCitizenshipNo" name="ClientCitizenshipNo[]" />
+                    </div>
+
+                        <!-- CLIENT CITIZENSHIP ISSUE DISTRICT -->
+                    <div class="field-group">
+                        <label for="Citizenship Issue District">Client Citizenship Issue District</label>
+                        <input type="text" id="ClientCitizenshipIssueDistrict" name="ClientCitizenshipIssueDistrict[]" />
+                    </div>
+
+                        <!-- CLIENT CITIZENSHIP ISSUE DATE -->
+                    <div class="field-group">
+                        <label for="Citizenship Issue Date">Client Citizenship Issue Date</label>
+                        <input type="text" id="ClientCitizenshipIssueDate" name="ClientCitizenshipIssueDate[]"/>
+                    </div>
+
+                        <!-- CLIENT FATHER NAME -->
+                    <div class="field-group">
+                        <label for="ClientFatherName">Client Father Name</label>
+                        <input type="text" id="ClientFatherName" name="ClientFatherName[]" />
+                    </div>
+
+                        <!-- CLIENT GRANDFATHER NAME -->
+                    <div class="field-group">
+                        <label for="ClientGrandFatherName">Client Grand Father Name</label>
+                        <input type="text" id="ClientGrandFatherName" name="ClientGrandFatherName[]" />
+                    </div>
+
+                    <!-- CLIENT SPOUSE NAME -->
+                    <div class="field-group">
+                        <label for="ClientSpouseName">Client Spouse Name</label>
+                        <input type="text" id="ClientSpouseName" name="ClientSpouseName[]" />
+                    </div>
+
+                    <!-- CLIENT REGISTRATION NO. -->
+                    <div class="field-group">
+                        <label for="ClientRegistrationNo">Client Registration No.</label>
+                        <input type="text" id="ClientRegistrationNo" name="ClientRegistrationNo[]" />
+                    </div>
+
+                    <!-- CLIENT REGISTRATION AUTHORITY -->
+                    <div class="field-group">
+                        <label for="ClientRegistrationAuthority">Client Registration Authority</label>
+                        <input type="text" id="ClientRegistrationAuthority" name="ClientRegistrationAuthority[]" />
+                    </div>
+
+                    <!-- CLIENT REGISTRATION DATE -->
+                    <div class="field-group">
+                        <label for="ClientRegistrationDate">Client Registration Date</label>
+                        <input type="text" id="ClientRegistrationDate" name="ClientRegistrationDate[]" />
+                    </div>
+
+                    <!-- CLIENT PAN No. -->
+                    <div class="field-group">
+                        <label for="ClientPANNo">Client PAN No.</label>
+                        <input type="number" id="ClientPANNo" name="ClientPANNo[]" />
+                    </div>
+
+                    <!-- PROPRIETER/DIRECTOR -->
+                    <div class="field-group">
+                        <label for="ProprieterDirector">Proprieter/ Director</label>
+                        <input type="text" id="ProprieterDirector" name="ProprieterDirector[]" />
+                    </div>
+
+                    <div class="field-group">
+                        <label for="Remarks">Remarks</label>
+                        <input type="text" id="Remarks" name="Remarks[]" />
+                    </div>
+                </div>
+            </div>
+            <button type="button" id="add-client-btn" class="add-btn" 
+                    onclick="addFields('client-container', 5, 'add-client-btn', 'Client')">
+                + Add Another Client
+            </button>
+            <div class="nav-btns">
+                <button type="button" class="prev-btn">Back</button>
+                <button type="button" class="next-btn">Next Step</button>
+            </div>
+        </div>        
+
+        <div class="form-section" id="section-3">
+            <div class="section-header">Step 3: Property Details</div>
+            <div id="property-container">
+                <div class="entry">
+                    <div class="entry-header"><h4 class="item-number">Property 1</h4></div>
+
+                    <!-- PLOT NO. -->
+                    <div class="field-group">
+                        <label for="PlotNo">Plot No.</label>
+                        <input type="number" id="PlotNo" name="PlotNo[]" required />
+                    </div>
+
+                    <!-- PLOT AREA AS PER LALPURJA -->
+                    <div class="field-group">
+                        <label for="LalpurjaArea">Area as per Lalpurja (B-K-D-K)</label>
+                        <input type="number" id="LalpurjaArea" name="LalpurjaArea[]" />
+                    </div>
+
+                    <!-- ADDRESS AS PER LALPURJA -->
+                    <div class="field-group">
+                        <label for="AddressLalpurja">Address as per Lalpurja</label>
+                        <input type="text" id="AddressLalpurja" name="AddressLalpurja[]" />
+                    </div>
+
+                        <!-- PRESENT ADDRESS -->
+                    <div class="field-group">
+                        <label for="PresentAddress">Present Address</label>
+                        <input type="text" id="PresentAddress" name="PresentAddress[]"/>
+                    </div>
+
+                                
+                        <!-- SHEET NO. OF CADASTRAL MAP -->
+                    <div class="field-group">
+                        <label for="SheetNo">Sheet No. of Cadastral Map</label>
+                        <input type="text" id="SheetNo" name="SheetNo[]" />
+                    </div>
+
+                        <!-- OWNER'S NAME -->
+                    <div class="field-group">
+                        <label for="OwnerName">Owner's Name</label>
+                        <input type="text" id="OwnerName" name="OwnerName[]" />
+                    </div>
+
+                        <!-- TYPE OF OWNERSHIP -->
+                    <div class="field-group">
+                        <label for="OwnershipType">Type of Ownership</label>
+                        <input type="text" id="OwnershipType" name="OwnershipType[]" />
+                    </div>
+
+                    <!-- CATEGORY OF LAND AS PER LALPURJA -->
+                    <div class="field-group">
+                        <label for="LandCategory">Category of land as per Lalpurja</label>
+                        <input type="text" id="LandCategory" name="LandCategory[]" />
+                    </div>
+
+                    <!-- MODE OF TRANSFER -->
+                    <div class="field-group">
+                        <label for="ModeofTransfer">Mode of Transfer</label>
+                        <input type="text" id="ModeofTransfer" name="ModeofTransfer[]" />
+                    </div>
+
+                    <!-- DATE OF REGISTRATION -->
+                    <div class="field-group">
+                        <label for="DateofRegistration">Date of Registration</label>
+                        <input type="text" id="DateofRegistration" name="DateofRegistration[]" />
+                    </div>
+
+                    <!-- COOLING PERIOD -->
+                    <div class="field-group">
+                        <label for="CoolingPeriod">Cooling Period</label>
+                        <input type="text" id="CoolingPeriod" name="CoolingPeriod[]" />
+                    </div>
+                    <BR></BR>
+                    <BR></BR>
+
+                        <!-- PHYSICAL CHARACTERSTICS OF LAND -->
+                    <h3>PHYSICAL CHARACTERSTICS OF LAND</h3>     
+                    <div class="field-group">
+                        <label for="PhysicalCharacterstics">Physical Characterstics of Land</label>
+                        <input type="text" id="PhysicalCharacterstics" name="PhysicalCharacterstics[]" />
+                    </div>
+
+                    <!-- PROPERTY USE -->
+                    <div class="field-group">
+                        <label for="PropertyUse">Property Use</label>
+                        <input type="text" id="PropertyUse" name="PropertyUse[]" />
+                    </div>
+
+                        <!-- ELECTRICITY -->
+                    <div class="field-group">
+                        <label for="Electricity">Is Electricity Supply Line Available?</label>
+                        <input type="text" id="Electricity" name="Electricity[]" />
+                    </div>
+
+                        <!-- WATERSUPPLY -->
+                    <div class="field-group">
+                        <label for="WaterSupply">Is Water Supply Line Available?</label>
+                        <input type="text" id="WaterSupply" name="WaterSupply[]" />
+                    </div>
+
+                    <!-- HIGH TENSION LINE  -->
+                    <div class="field-group">
+                        <label for="HighTension">Is there High Tension Line in the Property?</label>
+                        <input type="text" id="HighTension" name="HighTension[]" />
+                    </div>
+
+                    <!-- River Nearby  -->
+                    <div class="field-group">
+                        <label for="River">Is there River nearby the Property?</label>
+                        <input type="text" id="River" name="River[]" />
+                    </div>
+
+                    <!-- CREMATION AREA Nearby  -->
+                    <div class="field-group">
+                        <label for="Cremation">Is there Cremation Area nearby the Property?</label>
+                        <input type="text" id="Cremation" name="Cremation[]" />
+                    </div>
+
+                    <!-- ARMY BARRACK Nearby  -->
+                    <div class="field-group">
+                        <label for="ArmyBarrack">Is there Army Barrack nearby the Property?</label>
+                        <input type="text" id="ArmyBarrack" name="ArmyBarrack[]" />
+                    </div>
+
+                     <!-- NEAREST LANDMARK DETAIL  -->
+                    <div class="field-group">
+                        <label for="Landmark">Approximate distance from nearest landmaark and landmark info</label>
+                        <input type="text" id="Landmark" name="Landmark[]" />
+                    </div>
+
+                    <!-- Distance from nearby branch and branch name  -->
+                    <div class="field-group">
+                        <label for="NearestBranch">Approximate distance from nearby branch</label>
+                        <input type="text" id="NearestBranch" name="NearestBranch[]" />
+                    </div>
+
+                    
+                    <!-- GPS LOCATION  -->
+                    <div class="field-group">
+                        <label for="Gps">GPS Location</label>
+                        <input type="text" id="Gps" name="Gps[]"  />
+                    </div>
+
+                    <!-- COMMENT ON LAND HADBANDI -->
+                    <div class="field-group">
+                        <label for="Hadbandi"><h4>COMMENT ON LAND HADBANDI</h4></label>
+                        <input type="text" id="Hadbandi" name="Hadbandi[]" />
+                    </div>
+
+                                
+
+                    <br>
+                    <br>
+
+
+                    <h3>ACCESS ROAD DETAILS</h3>
+                    <!-- TYPE OF ROAD  -->
+                    <div class="field-group">
+                        <label for="RoadType">Type of Road</label>
+                        <input type="text" id="RoadType" name="RoadType[]" />
+                    </div>
+
+                        <!-- WIDTH OF ROAD AS PER FIELD  -->
+                    <div class="field-group">
+                        <label for="RoadWidthField">Width of Road as per Field (Feet)</label>
+                        <input type="text" id="RoadWidthField" name="RoadWidthField[]" />
+                    </div>
+
+                    <!-- WIDTH OF ROAD AS PER CADASTRAL MAP  -->
+                    <div class="field-group">
+                        <label for="RoadWidthMap">Width of Road as per Cadastral Map (Feet)</label>
+                        <input type="text" id="RoadWidthMap" name="RoadWidthMap[]" />
+                    </div>
+
+                    <!-- RIGHT OF WAY (ROW)  -->
+                    <div class="field-group">
+                        <label for="Row">Right of Way- ROW (Feet)</label>
+                        <input type="text" id="ROW" name="Row[]" />
+                    </div>
+
+                    <br>
+                    <br>
+                    
+
+                    <h3>FOUR BOUNDARY DETAILS</h3>
+
+                    <!-- EAST  -->
+                    <div class="field-group">
+                        <label for="East">East</label>
+                        <input type="text" id="East" name="East[]" />
+                    </div>
+
+                    <!-- WEST  -->
+                    <div class="field-group">
+                        <label for="West">West</label>
+                        <input type="text" id="West" name="West[]"  />
+                    </div>
+
+                    
+                    <!-- NORTH -->
+                    <div class="field-group">
+                        <label for="North">North</label>
+                        <input type="text" id="North" name="North[]" />
+                    </div>
+
+                    <!-- SOUTH  -->
+                    <div class="field-group">
+                        <label for="South">South</label>
+                        <input type="text" id="South" name="South[]" />
+                    </div>
+
+                    <!-- COMMENT ON BOUNDARY DEMARCATION -->
+                    <div class="field-group">
+                        <label for="Boundary"><h4>Comment on Boundary Demarcation</h4></label>
+                        <input type="text" id="Boundary" name="Boundary[]" />
+                    </div>
+
+                    <br>
+                    <br>
+                    
+
+                    <h3>CALCULATION DETAILS</h3>
+
+                    <!-- AREA AS PER LALPURJA (DHUR)   -->
+                    <div class="field-group">
+                        <label for="LorcArea">Area as per Lalpurja (Dhur)</label>
+                        <input type="number" id="LorcArea" name="LorcArea[]" />
+                    </div>
+
+                    <!-- AREA AS PER CADASTRAL MAP (DHUR)   -->
+                    <div class="field-group">
+                        <label for="MapArea">Area as per Cadastral Map (Dhur)</label>
+                        <input type="number" id="MapArea" name="MapArea[]" />
+                    </div>
+
+                    <!-- AREA AS PER FIELD (DHUR)   -->
+                    <div class="field-group">
+                        <label for="FieldArea">Area as per Field Measurement (Dhur)</label>
+                        <input type="number" id="FieldArea" name="FieldArea[]" />
+                    </div>
+
+                    <!-- DEDUCTION FOR ROW (DHUR)   -->
+                    <div class="field-group">
+                        <label for="RowDeductArea">Deduction for ROW (Dhur) </label>
+                        <input type="number" id="RowDeductArea" name="RowDeductArea[]" />
+                    </div>
+
+                    <!-- DEDUCTION FOR SETBACK OF RIVER/PAINI/KULO (DHUR)   -->
+                    <div class="field-group">
+                        <label for="RiverDeductArea">Deduction for Setback of River/Paini/Kulo (Dhur)</label>
+                        <input type="number" id="RiverDeductArea" name="RiverDeductArea[]" />
+                    </div>
+
+
+                    <!-- DEDUCTION FOR HIGH TENSION LINE (DHUR)   -->
+                    <div class="field-group">
+                        <label for="HighTensionDeductArea">Deduction for High Tension Line (Dhur)  </label>
+                        <input type="number" id="RowDeductArea" name="RowDeductArea[]" />
+                    </div>
+
+                    <!-- DEDUCTION FOR LAND DEVELOPMENT (DHUR)   -->
+                    <div class="field-group">
+                        <label for="LandDevDeductArea">Deduction for Land Development (Dhur)  </label>
+                        <input type="number" id="LandDevDeductArea" name="LandDevDeductArea[]"  />
+                    </div>
+
+                    <!-- NET AREA CONSIDERED FOR VALUATION (DHUR)   -->
+                    <div class="field-group">
+                        <label for="NetArea">Net Area Considered for Valuation (Dhur)  </label>
+                        <input type="number" id="NetArea" name="NetArea[]" />
+                    </div>
+
+                    <br>
+                    <br>
+                    <h3>VALUATION BY BELTING</h3>
+
+                    <!-- AREA CONSIDERED FOR VALUATION-PART A (DHUR)   -->
+                    <div class="field-group">
+                        <label for="AreaPartA">PART A- Net Area Considered for Valuation (Dhur)  </label>
+                        <input type="number" id="AreaPartA" name="AreaPartA[]" />
+                    </div>
+
+                    <!-- AREA CONSIDERED FOR VALUATION-PART B (DHUR)   -->
+                    <div class="field-group">
+                        <label for="AreaPartB">PART B- Net Area Considered for Valuation (Dhur)  </label>
+                        <input type="number" id="AreaPartB" name="AreaPartB[]" />
+                    </div>
+
+                    <!-- AREA CONSIDERED FOR VALUATION-PART C (DHUR)   -->
+                    <div class="field-group">
+                        <label for="AreaPartC">PART C- Net Area Considered for Valuation (Dhur)  </label>
+                        <input type="number" id="AreaPartC" name="AreaPartC[]"  />
+                    </div>
+
+                    <!-- AREA CONSIDERED FOR VALUATION-PART D (DHUR)   -->
+                    <div class="field-group">
+                        <label for="AreaPartD">PART D- Net Area Considered for Valuation (Dhur)  </label>
+                        <input type="number" id="AreaPartD" name="AreaPartD[]"  />
+                    </div>
+
+                    <!-- MARKET RATE-PART A (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="MRPartA">PART A- Market Rate (per Dhur)  </label>
+                        <input type="number" id="MRPartA" name="MRPartA[]"  />
+                    </div>
+
+                    <!-- MARKET RATE-PART B (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="MRPartB">PART B- Market Rate (per Dhur)  </label>
+                        <input type="number" id="MRPartB" name="MRPartB[]" />
+                    </div>
+
+                    <!-- MARKET RATE-PART C (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="MRPartC">PART C- Market Rate (per Dhur)  </label>
+                        <input type="number" id="MRPartC" name="MRPartC[]" />
+                    </div>
+
+                    <!-- MARKET RATE-PART D (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="MRPartC">PART D- Market Rate (per Dhur)  </label>
+                        <input type="number" id="MRPartD" name="MRPartD[]" />
+                    </div>
+
+                    <!-- GOVERNMENT RATE-PART A (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="GRPartA">PART A- Government Rate (per Dhur)  </label>
+                        <input type="number" id="GRPartA" name="GRPartA[]" />
+                    </div>
+
+                    <!-- GOVERNMENT RATE-PART B (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="GRPartB">PART B- Government Rate (per Dhur)  </label>
+                        <input type="number" id="GRPartB" name="GRPartB[]" />
+                    </div>
+
+                    <!-- GOVERNMENT RATE-PART C (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="GRPartC">PART C- Government Rate (per Dhur)  </label>
+                        <input type="number" id="GRPartC" name="GRPartC[]" />
+                    </div>
+
+                    <!-- GOVERNMENT RATE-PART D (PER DHUR)   -->
+                    <div class="field-group">
+                        <label for="GRPartD">PART D- Government Rate (per Dhur)  </label>
+                        <input type="number" id="GRPartD" name="GRPartD[]" />
+                    </div>
+
+                    <br>
+                    <br>
+                    <h3>Define MV:GV Ratio & DV Factor</h3>
+
+                    <!-- MARKET VALUE FACTOR (e.g.  0.7*MV)   -->
+                    <div class="field-group">
+                        <label for="MVF">MARKET VALUE FACTOR (e.g. 0.7*MV)</label>
+                        <input type="number" id="MVF" name="MVF[]"  />
+                    </div>
+
+                        <!-- GOVERNMENT VALUE FACTOR (e.g.  0.3*GV)   -->
+                    <div class="field-group">
+                        <label for="GVF">GOVERNMENT VALUE FACTOR (e.g. 0.3*GV)</label>
+                        <input type="number" id="GVF" name="GVF[]"  />
+                    </div>
+
+                    <!-- DISTRESS VALUE FACTOR (e.g.  0.8*FMV)   -->
+                    <div class="field-group">
+                        <label for="DVF">DISTRESS VALUE FACTOR (e.g. 0.8*FMV)</label>
+                        <input type="number" id="DVF" name="DVF[]"  />
+                    </div>
+
+                        
+                            
+                        
+                    
+                    <br>
+                                    
+                    <!-- REMARKS, SPECIAL COMMENTS & LIMITING CONDITIONS-->
+                    <div class="field-group">
+                        <label for="RemarksComments"><h4>REMARKS, SPECIAL COMMENTS & LIMITING CONDITIONS</h4></label>
+                        <input type="text" id="RemarksComments" name="RemarksComments[]" />
+                    </div>
+                   
+                </div>
+            </div>
+            <button type="button" id="add-property-btn" class="add-btn" 
+                    onclick="addFields('property-container', 10, 'add-property-btn', 'Property')">
+                + Add Another Property
+            </button>
+            <div class="nav-btns">
+                <button type="button" class="prev-btn">Back</button>
+                <button type="button" class="next-btn">Next Step</button>
+            </div>
+        </div>
+
+
+       <!-- Step 4: BUILDING DETAILS -->
+        <div class="form-section" id="section-4">
+            <div class="section-header">Step 4: Building Details</div>
+            <div id="building-container">
+                <div class="entry">
+                    <div class="entry-header"><h4 class="item-number">Building Details 1</h4></div>
+                                   
+                     <!-- Building Owner  -->
+                    <div class="field-group">
+                        <label for="BldgOwner">Building Owner Name</label>
+                        <input type="text" id="BldgOwner" name="BldgOwner[]" required />
+                    </div>
+
+                    <!-- Building Constructed on Plot No.  -->
+                    <div class="field-group">
+                        <label for="ConstructOnPlot">Building Constructed on Plot No.</label>
+                        <input type="text" id="ConstructOnPlot" name="ConstructOnPlot[]" required />
+                    </div>
+
+                        <!--  Address of Building as per Lalpurja  -->
+                    <div class="field-group">
+                        <label for="BldgAddressLalpurja">Address of Building as per Lalpurja</label>
+                        <input type="text" id="BldgAddressLalpurja" name="BldgAddressLalpurja[]" />
+                    </div>
+
+                    <!-- Present Address of Building  -->
+                    <div class="field-group">
+                        <label for="BldgAddressPresent">Present Address of Building</label>
+                        <input type="text" id="BldgAddressPresent" name="BldgAddressPresent[]" />
+                    </div>
+
+                    <!-- Building Naksapass Certificate Type  -->
+                    <div class="field-group">
+                        <label for="BldgCertificateType">Building Naksapass Certificate Type</label>
+                        <input type="text" id="BldgCertificateType" name="BldgCertificateType[]" />
+                    </div>
+
+                    <!-- Building Naksapass Certificate No. & Issue Date -->
+                    <div class="field-group">
+                        <label for="BldgCertificateNoDate">Building Naksapass Certificate No. & Issue Date</label>
+                        <input type="text" id="BldgCertificateNoDate" name="BldgCertificateNoDate[]" />
+                    </div>
+
+                    <!-- Building Structural System  -->
+                    <div class="field-group">
+                        <label for="BldgStructureSystem">Building Structural System Type</label>
+                        <input type="text" id="BldgStructureSystem" name="BldgStructureSystem[]" />
+                    </div>
+
+                    <!-- Building Plinth Area -->
+                    <div class="field-group">
+                        <label for="PlinthArea">Building Plinth Area (Sq.Ft.)</label>
+                        <input type="number" id="PlinthArea" name="PlinthArea[]" />
+                    </div>
+
+                    <!-- No. of Storey -->
+                    <div class="field-group">
+                        <label for="StoreyNo">No. of Storey of Building</label>
+                        <input type="number" id="StoreyNo" name="StoreyNo[]" />
+                    </div>
+
+                    <!-- Age of Building -->
+                    <div class="field-group">
+                        <label for="StoreyNo">No. of Storey of Building</label>
+                        <input type="number" id="StoreyNo" name="StoreyNo[]" />
+                    </div>
+
+                    <!-- Height of Plinth Level from Road Level (Ft.) -->
+                    <div class="field-group">
+                        <label for="PlinthHeight">Height of Plinth Level From Road Level (feet)</label>
+                        <input type="number" id="PlinthHeight" name="PlinthHeight[]" />
+                    </div>
+
+                    <!-- Finishing Level of Building -->
+                    <div class="field-group">
+                        <label for="FinishLevel">Finishing Level of Building</label>
+                        <input type="text" id="FinishLevel" name="FinishLevel[]" />
+                    </div>
+                    
+
+                    <!-- Safe Basement Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeBf">Safe Basement Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeBf" name="SafeBf[]" />
+                    </div>
+
+                    <!-- Safe Ground Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeGf">Safe Ground Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeGf" name="SafeGf[]" />
+                    </div>
+
+                    <!-- Safe First Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeFf">Safe First Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeFf" name="SafeFf[]" />
+                    </div>
+
+                    <!-- Safe Second Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeSf">Safe Second Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeSf" name="SafeSf[]" />
+                    </div>
+
+                    <!-- Safe Third Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeTf">Safe Third Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeTf" name="SafeTf[]" />
+                    </div>
+
+                    
+                    <!-- Safe Fourth Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeFourthf">Safe Fourth Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeFourthf" name="SafeFourthf[]"  />
+                    </div>
+
+                    <!-- Safe Fifth Floor Area(Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="SafeFifthf">Safe Fifth Floor Area (Sq.Ft.)</label>
+                        <input type="number" id="SafeFifthf" name="SafeFifthf[]" />
+                    </div>
+
+                    <!-- Rate of Basement Floor(per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateBf">Rate of Basement Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateBf" name="RateBf[]" />
+                    </div>
+
+                    <!-- Rate of Ground Floor Area(per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateGf">Rate of Ground Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateGf" name="RateGf[]" />
+                    </div>
+
+                    <!-- Rate of First Floor (per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateFf">Rate of First Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateFf" name="RateFf[]" />
+                    </div>
+
+                    <!-- Rate of Second Floor (per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateSf">Rate of Second Floor  (per Sq.Ft.)</label>
+                        <input type="number" id="RateSf" name="RateSf[]" />
+                    </div>
+
+                    <!-- Rate of Third Floor(per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateTf">Rate of Third Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateTf" name="RateTf[]" />
+                    </div>
+
+                    
+                    <!-- Rate of Fourth Floor (per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateFourthf">Rate of Fourth Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateFourthf" name="RateFourthf[]" />
+                    </div>
+
+                    <!-- Rate of Fifth Floor (per Sq.Ft.)  -->
+                    <div class="field-group">
+                        <label for="RateFifthf">Rate of Fifth Floor (per Sq.Ft.)</label>
+                        <input type="number" id="RateFifthf" name="RateFifthf[]"  />
+                    </div>
+
+                    <!-- Building FMV Factor  -->
+                    <div class="field-group">
+                        <label for="BldgFMVfactor">Building FMV Factor of MV</label>
+                        <input type="number" id="BldgFMVfactor" name="BldgFMVfactor[]" />
+                    </div>
+
+                    <!-- Building DV Factor  -->
+                    <div class="field-group">
+                        <label for="BldgDVfactor">Building DV Factor of FMV</label>
+                        <input type="number" id="BldgDVfactor" name="BldgDVfactor[]" />
+                    </div>
+
+                    <!-- Comments & Remarks of Building  -->
+                    <div class="field-group">
+                        <label for="CommentsBldg">Comments & Remarks of Buildings</label>
+                        <input type="text" id="CommentsBldg" name="CommentsBldg[]" />
+                    </div>
+
+
+
+                </div>
+            </div>
+            <button type="button" id="add-building-btn" class="add-btn" 
+                    onclick="addFields('building-container', 10, 'add-building-btn', 'Building')">
+                + Add Another Building
+            </button>
+            <div class="nav-btns">
+                <button type="button" class="prev-btn">Back</button>
+                <button type="button" class="next-btn">Next Step</button>
+            </div>
+        </div>
+
+        <div class="form-section" id="section-5">
+            <div class="section-header">Step 3: Remarks & Comments</div>
+            <div id="Remarks">
+                <div class="entry">
+                    <div class="entry-header"><h4 class="item-number">Remarks</h4></div>
+                    <div class="field-group">
+                        <label>Remarks & Comments</label>
+                        <input type="text" name="Remarks" >
+                    </div>
+                                        
+                </div>
+            </div>
+            <div class="nav-btns">
+                <button type="button" class="prev-btn">Back</button>
+                <button type="button" class="next-btn">Next Step</button>
+            </div>
+        </div>
+
+        <div class="form-section" id="section-preview">
+            <div class="section-header">Review Your Entry</div>
+            <p style="color: #666; font-size: 14px;">Please review the information below before final submission.</p>
+    
+            <div id="preview-content" style="background: #fff; border: 1px solid #ddd; padding: 15px; border-radius: 5px; margin-bottom: 20px; max-height: 400px; overflow-y: auto;">
+        </div>
+
+        <div class="nav-btns">
+            <button type="button" class="prev-btn">Back to Edit</button>
+            <button type="submit" id="mainSubmit" style="background: #28a745;">Confirm & Submit All Data</button>
+        </div>
+        </div>
+    </form>
+    
+    <div id="successMsg">
+        <h2>Submission Successful!</h2>
+        <p>Your data has been saved to the spreadsheet.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
